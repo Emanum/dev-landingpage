@@ -18,7 +18,8 @@ const articles = Object.values(articleFiles).map((mod) => ({
 	frontmatter: mod.frontmatter,
 	url: mod.url,
 }));
-const featuredProject = projects[3];
+// Chosen by file, not by position: the glob order changes when a project is added.
+const featuredProject = projects.find((p) => p.url?.endsWith('/project/avalancheMpm')) ?? projects[0];
 const featuredArticle = articles[1];
 
 // Full Astro Component Syntax:
