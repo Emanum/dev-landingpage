@@ -1,13 +1,16 @@
 // Tokens
 :root {
 	// (c)olor
-	--c-black: #05091e;
-	--c-blue: #46b4ff;
-	--c-gray: #90aab7;
-	--c-green: #9ef2cb;
-	--c-pink: #ffb8d9;
-	--c-orange: #ffb7a3;
-	--c-yellow: #ffdace;
+	// Violet scheme: a dark night purple with a soft violet glow, lavender and pale rose accents.
+	// The accent names are kept from the previous scheme because components use them for
+	// the alternating tag colours.
+	--c-black: #110d1f;
+	--c-blue: #b08cf5; // violet, links and active elements
+	--c-gray: #a99bc6; // muted lavender
+	--c-green: #d8c8f5; // light lavender
+	--c-pink: #f2c4da; // soft rose
+	--c-orange: #c6a2f0; // lilac
+	--c-yellow: #f5e6ee; // pale pink-white
 	--c-white: #fff;
 
 	// (f)ont

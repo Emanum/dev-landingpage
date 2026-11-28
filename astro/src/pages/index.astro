@@ -52,7 +52,9 @@ const featuredArticle = articles[1];
 
 			.gradient,
 			.gradient2 {
-				background-image: url('/assets/mesh-gradient-darkblue.png');
+				background-image: radial-gradient(ellipse at 25% 30%, #7a55cc 0%, transparent 65%),
+					radial-gradient(circle at 80% 75%, rgba(242, 196, 218, 0.35) 0%, transparent 45%),
+					linear-gradient(160deg, #1b1533 0%, #110d1f 100%);
 				background-size: cover;
 				pointer-events: none;
 				mix-blend-mode: screen;
